@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: lib4sbom
-  version: "0.11.1"
+  version: "0.11.2"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 source:
   # There is no sdist on PyPI
   url: https://github.com/anthonyharrison/${{ name }}/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: f02d01ab9471ba2d218cfd5345be52b39f47e60cf195b66f7c64fbc5f2b8693f
+  sha256: e7f912a0071d817400e0fe81d10fa82b91dddd6f82d9c6f4cdb74b6a5b18bf99
 
 build:
   number: 0
